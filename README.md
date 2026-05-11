@@ -1,0 +1,1 @@
+In today’s digital world, banks and financial institutions are moving from manual processes to online systems to make services faster and more efficient. The Loan Management System (LMS) is a web-based application developed to simplify and automate the complete loan process, including loan application, verification, approval, and status tracking.
